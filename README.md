@@ -1,17 +1,40 @@
-# pawleaf
+# PawLeaf
 
-A new Flutter project.
+PawLeaf is a Flutter-based application designed to help users manage their plants and pets through an organized and user-friendly interface.
+
+## Project Status
+
+Work in Progress (WIP)
+
+## Technologies
+
+- Flutter
+- Dart
+- Material 3
+- Drift (local database integration)
+
+## Current Work
+
+- Reminder screen
+- Add/Edit Reminder screen
+- Reminder management
+- Local database integration
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this project locally:
 
-A few resources to get you started if this is your first Flutter project:
+1. Install Flutter SDK.
+2. Clone the repository.
+3. Open the project folder in VS Code.
+4. Run:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Flutter Resources
+
+- https://docs.flutter.dev/get-started/learn-flutter
+- https://docs.flutter.dev/get-started/codelab
